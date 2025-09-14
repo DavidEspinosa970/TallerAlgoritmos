@@ -1,0 +1,9 @@
+ Historia de la Verificación de Palíndromos
+
+Un palíndromo es una palabra o frase que se lee igual hacia adelante y hacia atrás.
+
+Este concepto se conoce desde la antigüedad y aparece en muchas culturas.
+
+En programación, verificar palíndromos es un ejercicio común para entender manejo de strings y estructuras de control.
+
+Es útil para practicar índices, ciclos y condiciones.

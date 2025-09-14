@@ -1,0 +1,15 @@
+🧠 Explicación del código de Ordenamiento por Selección
+
+Selection Sort recorre la lista buscando el elemento más pequeño y lo intercambia con el primer elemento. 
+Luego repite el proceso con el resto de la lista, sin incluir los elementos ya ordenados.
+
+Usa dos bucles: el externo recorre la lista y el interno busca el valor mínimo en cada pasada.
+
+
+
+👨‍💻 Ejemplo:
+Entrada: [64, 25, 12, 22, 11]
+Proceso:
+- Encuentra el menor (11) y lo coloca en la primera posición
+- Luego el segundo menor (12), y así sucesivamente
+Resultado: [11, 12, 22, 25, 64]

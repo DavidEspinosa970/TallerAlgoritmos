@@ -1,0 +1,5 @@
+Para convertir un número decimal a binario, se divide sucesivamente por 2.
+
+Los residuos de cada división forman los dígitos binarios, leídos de abajo hacia arriba.
+
+El código implementa este método usando un ciclo while y concatenando los bits resultantes.

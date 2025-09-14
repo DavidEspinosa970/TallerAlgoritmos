@@ -1,0 +1,12 @@
+🧠 Explicación del código de Búsqueda Binaria
+
+La búsqueda binaria busca un valor en una lista ordenada dividiéndola en mitades.
+
+Se compara el valor medio con el buscado:
+- Si es igual, se encontró.
+- Si es mayor, se busca en la mitad izquierda.
+- Si es menor, en la derecha.
+
+Este proceso se repite hasta encontrar el valor o que no queden elementos por buscar.
+
+Es mucho más rápida que la búsqueda lineal en listas grandes.

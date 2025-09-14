@@ -1,0 +1,7 @@
+El Algoritmo de Euclides fue creado por el matemático griego Euclides alrededor del año 300 a.C.
+
+Se utiliza para calcular el Máximo Común Divisor (MCD) de dos números enteros. Funciona dividiendo 
+repetidamente el número mayor por el menor y reemplazando los números por el divisor y el resto, 
+hasta que el resto sea cero. El último divisor es el MCD.
+
+Es uno de los algoritmos más antiguos y aún se usa hoy por su eficiencia y simplicidad.

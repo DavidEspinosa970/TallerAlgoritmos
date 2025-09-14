@@ -1,0 +1,7 @@
+🧠 Explicación del código de Fibonacci Iterativo
+La sucesión de Fibonacci es una serie donde cada número se obtiene sumando los dos anteriores.
+
+Ejemplo: 0, 1, 1, 2, 3, 5, 8, 13...
+
+El código usa un ciclo para calcular cada término sin usar recursión, mejorando eficiencia.
+

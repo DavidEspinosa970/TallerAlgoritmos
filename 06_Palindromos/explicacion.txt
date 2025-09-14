@@ -1,0 +1,5 @@
+Un palíndromo es una palabra o frase que se lee igual al derecho y al revés.
+
+El código compara caracteres desde los extremos hacia el centro para verificar esta igualdad.
+
+Si encuentra diferencias, devuelve falso; si llega al centro sin diferencias, devuelve verdadero.

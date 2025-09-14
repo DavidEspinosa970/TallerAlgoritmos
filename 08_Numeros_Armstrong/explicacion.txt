@@ -1,0 +1,5 @@
+Un número es Armstrong si la suma de sus dígitos elevados al número de dígitos es igual al mismo número.
+
+Por ejemplo, 153 = 1³ + 5³ + 3³.
+
+El código extrae cada dígito, lo eleva a la potencia correspondiente y suma los resultados para verificar la condición.

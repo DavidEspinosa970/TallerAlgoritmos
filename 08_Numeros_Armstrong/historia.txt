@@ -1,0 +1,7 @@
+ Historia de los Números Armstrong
+
+Los números Armstrong (o números narcisistas) son números que son iguales a la suma de las potencias de sus dígitos.
+
+Por ejemplo, 153 es un número Armstrong porque 1³ + 5³ + 3³ = 153.
+
+Estos números son un concepto clásico en matemáticas recreativas y ayudan a entender propiedades de los números y operaciones con dígitos.

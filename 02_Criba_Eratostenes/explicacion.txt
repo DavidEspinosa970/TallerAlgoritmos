@@ -1,0 +1,22 @@
+🧠 Explicación del código de la Criba de Eratóstenes
+
+def criba_eratostenes(n):
+    primos = [True] * (n + 1)
+    # Se asume que todos los números del 0 al n son primos
+
+    primos[0] = primos[1] = False
+    # El 0 y el 1 no son primos
+
+    for i in range(2, sqrt(n)):
+        if primos[i]:
+            # Si i es primo, eliminamos sus múltiplos
+            for j in range(i * i, n + 1, i):
+                primos[j] = False
+
+    return [i for i, es_primo in enumerate(primos) if es_primo]
+    # Se devuelven los números cuyo valor en el array sigue siendo True
+
+
+👨‍💻 Ejemplo:
+n = 10
+→ Resultado: [2, 3, 5, 7]

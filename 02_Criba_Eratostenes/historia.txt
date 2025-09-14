@@ -1,0 +1,6 @@
+La Criba de Eratóstenes fue ideada por el matemático griego Eratóstenes en el siglo III a.C.
+
+Es un método antiguo y eficiente para encontrar todos los números primos menores o iguales a un número dado. 
+Funciona eliminando los múltiplos de cada número primo comenzando desde el 2.
+
+Es uno de los algoritmos más conocidos en teoría de números y aún se usa por su simplicidad y rapidez.

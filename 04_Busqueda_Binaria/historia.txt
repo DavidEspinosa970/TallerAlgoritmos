@@ -1,0 +1,7 @@
+La búsqueda binaria es un algoritmo eficiente utilizado para encontrar un elemento en una lista ordenada.
+
+Fue introducido como concepto en los años 40, y desde entonces ha sido fundamental en la informática, 
+especialmente en estructuras como arreglos ordenados, árboles y bases de datos.
+
+Funciona dividiendo el rango de búsqueda por la mitad en cada paso, reduciendo drásticamente 
+el número de comparaciones necesarias. Gracias a su velocidad, es ampliamente utilizado en el desarrollo de software.

@@ -1,0 +1,8 @@
+El algoritmo de ordenamiento por selección (Selection Sort) es un método clásico de ordenamiento 
+propuesto en los primeros días de la informática.
+
+Su funcionamiento se basa en buscar el valor mínimo (o máximo) en una lista y colocarlo en su 
+posición correcta, repitiendo este proceso para cada posición.
+
+Aunque no es el algoritmo más eficiente para listas grandes, es muy útil para entender los 
+conceptos básicos de ordenamiento y comparación.

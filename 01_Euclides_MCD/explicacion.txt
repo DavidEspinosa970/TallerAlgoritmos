@@ -1,0 +1,23 @@
+🧠 Explicación del código del Algoritmo de Euclides
+
+def mcd(a, b):
+    # Función que calcula el MCD de a y b
+
+    while b:
+        # Mientras b no sea 0
+
+        a, b = b, a % b
+        # a toma el valor de b, y b toma el residuo de a dividido por b
+
+    return a
+    # Cuando b llega a 0, a es el MCD y se retorna
+
+
+👨‍💻 Ejemplo:
+a = 60, b = 48
+
+Iteraciones:
+1: a = 48, b = 60 % 48 = 12
+2: a = 12, b = 48 % 12 = 0
+
+Resultado: MCD = 12

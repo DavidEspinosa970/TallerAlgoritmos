@@ -1,0 +1,9 @@
+ Historia de la Conversión Decimal a Binario
+
+La representación binaria es la base del sistema numérico utilizado en computadoras.
+
+Convertir números decimales a binarios es una operación fundamental en informática.
+
+El método clásico consiste en dividir el número decimal sucesivamente entre 2 y registrar los residuos.
+
+Este algoritmo es simple y efectivo para entender sistemas numéricos y bases.
